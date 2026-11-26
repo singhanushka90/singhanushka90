@@ -1,6 +1,6 @@
 👋 Hi, I'm Anushka Singh
 
-🚀 Aspiring AI Engineer | Machine Learning | Generative AI | RA
+🚀 Aspiring AI Engineer | Machine Learning | Generative AI | RAG
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Passionate+about+Artificial+Intelligence;Building+AI-Powered+Applications;Exploring+LLMs+%26+Agentic+AI;Learning+and+Building+Every+Day!" alt="Typing SVG" />
@@ -124,7 +124,7 @@ I'm always interested in connecting with developers, AI enthusiasts and people w
   <a href="YOUR_LINKEDIN_URL">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto: anushkas28940@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>---
