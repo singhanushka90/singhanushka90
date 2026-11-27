@@ -1,6 +1,6 @@
 👋 Hi, I'm Anushka Singh
 
-🚀 Aspiring AI Engineer | Machine Learning | Generative AI | RA
+🚀 Aspiring AI Engineer | Machine Learning | Generative AI | RAG
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Passionate+about+Artificial+Intelligence;Building+AI-Powered+Applications;Exploring+LLMs+%26+Agentic+AI;Learning+and+Building+Every+Day!" alt="Typing SVG" />
