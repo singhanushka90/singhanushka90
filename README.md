@@ -121,7 +121,7 @@ I'm always interested in connecting with developers, AI enthusiasts and people w
   <a href="https://github.com/singhanushka90">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="">
+  <a href="in/anushka-singh-5b6874353">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto: anushkas28940@gmail.com">
