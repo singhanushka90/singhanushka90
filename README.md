@@ -105,7 +105,7 @@ Some other projects I've explored:
 
 - 🤖 Spam Detection MLOps
 - 🩺 MedRAG AI
-- 🧬 OvaSense
+- 🧬 OvaSense Prediction 
 - 🔍 RepoLens AI
 - 📈 Churn Prediction
 - ❤️ Heart Disease Prediction
