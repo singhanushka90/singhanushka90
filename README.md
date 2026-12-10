@@ -110,7 +110,7 @@ Some other projects I've explored:
 - 📈 Churn Prediction
 - ❤️ Heart Disease Prediction
 - 📰 Fake News Detection
-- ✈️
+- ✈️ TripMind
 
 Explore more on my "GitHub repositories" (https://github.com/singhanushka90?tab=repositories).
 
