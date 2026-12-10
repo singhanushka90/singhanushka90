@@ -105,11 +105,12 @@ Some other projects I've explored:
 
 - 🤖 Spam Detection MLOps
 - 🩺 MedRAG AI
-- 🧬 OvaSense Prediction 
+- 🧬 OvaSense 
 - 🔍 RepoLens AI
 - 📈 Churn Prediction
 - ❤️ Heart Disease Prediction
 - 📰 Fake News Detection
+- ✈️
 
 Explore more on my "GitHub repositories" (https://github.com/singhanushka90?tab=repositories).
 
