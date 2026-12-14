@@ -1,4 +1,4 @@
-👋 Hi, I'm Anushka Sin
+👋 Hi, I'm Anushka Si
 
 🚀 Aspiring AI Engineer | Machine Learning | Generative AI | RAG
 
