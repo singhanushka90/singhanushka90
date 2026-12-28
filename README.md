@@ -1,24 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
-<rect width="800" height="420" rx="24" fill="#1e1b4b"/>
-<rect x="470" y="70" width="270" height="180" rx="12" fill="#0f172a" stroke="#818cf8" stroke-width="5"/>
-<g stroke-width="9" stroke-linecap="round">
-<path d="M495 105h90" stroke="#f472b6"/><path d="M515 135h160" stroke="#67e8f9"/><path d="M515 165h110" stroke="#a7f3d0"/><path d="M535 195h140" stroke="#fde68a"/><path d="M495 222h70" stroke="#c4b5fd"/>
-<animate attributeName="opacity" values="1;.4;1" dur="2s" repeatCount="indefinite"/>
-</g>
-<path d="M595 250h20v70h-20z" fill="#818cf8"/>
-<path d="M175 190C160 60 390 60 375 190L395 290H155Z" fill="#3b1f1a"/>
-<path d="M175 330C180 225 370 225 375 330Z" fill="#ec4899"/>
-<rect x="258" y="205" width="34" height="40" fill="#e8a87c"/>
-<circle cx="275" cy="165" r="62" fill="#f2bd94"/>
-<path d="M212 165C205 75 345 75 338 165C310 150 290 130 280 110C265 140 240 155 212 165Z" fill="#3b1f1a"/>
-<g fill="#1f2937"><circle cx="252" cy="172" r="5"/><circle cx="298" cy="172" r="5"/></g>
-<g fill="none" stroke="#1f2937" stroke-width="3"><circle cx="252" cy="172" r="17"/><circle cx="298" cy="172" r="17"/><path d="M269 172h12M260 200q15 12 30 0"/></g>
-<path d="M208 165C205 70 345 70 342 165" fill="none" stroke="#67e8f9" stroke-width="10"/>
-<g fill="#67e8f9"><rect x="196" y="150" width="22" height="45" rx="10"/><rect x="332" y="150" width="22" height="45" rx="10"/></g>
-<path d="M185 255h180l-12 75H197Z" fill="#cbd5e1"/>
-<circle cx="275" cy="292" r="12" fill="#6d28d9"/>
-<rect x="60" y="328" width="690" height="20" rx="8" fill="#a16207"/>
-<path d="M90 348h18v60H90zM700 348h18v60h-18z" fill="#854d0e"/>
-<path d="M90 280h45v48H90z" fill="#f472b6"/><path d="M135 290q30 10 0 25" fill="none" stroke="#f472b6" stroke-width="7"/>
-<text x="400" y="45" fill="#fff" font-family="monospace" font-size="24" text-anchor="middle">&lt;/&gt; Code. Learn. Build.</text>
-</svg>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,100:6d28d9&height=220&section=header&text=Anushka%20Singh&fontSize=55&fontColor=ffffff" width="100%">
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=EC4899&center=true&vCenter=true&width=500&lines=Aspiring+AI+Engineer;LLM+%26+RAG+Builder;Always+Learning+%F0%9F%9A%80" alt="Typing intro">
+</p>
+
+<p align="center"><img src="./coder.svg" width="90%" alt="Girl coding on a computer"></p>
+
+## 👩‍💻 About Me
+3rd-year B.Tech (AI & Data Science) student at KMCLU, Lucknow. I build LLM and RAG applications, and I'm looking for an **AI Engineer internship**.
+
+## 🚀 Featured Projects
+
+| 🔐 [KnoVault](https://github.com/singhanushka90/KnoVault) | 🔍 [RepoLens AI](https://github.com/singhanushka90/RepoLens-AI) |
+|---|---|
+| Multi-tenant RAG knowledge base with role-based access | RAG-based AI project reviewer |
+| `Qdrant` `MongoDB` `RBAC` | `FastAPI` `React` `JWT` |
+
+| 🏥 [Niramaya AI](https://github.com/singhanushka90/Niramaya-AI) | 🤖 [Medical Chatbot](https://github.com/singhanushka90/Medical-Chatbot) |
+|---|---|
+| Medical document processing with OCR and classification | LLM chatbot for medical questions (educational only) |
+| `FastAPI` `Qdrant` `OCR` | `LangChain` `Groq` |
+
+## 🛠️ Tech Stack
+<p align="center"><img src="https://skillicons.dev/icons?i=py,fastapi,mongodb,postgres,aws,git,github,vscode" alt="Tech stack"></p>
+
+**Also:** Machine Learning, Deep Learning, LangChain, LangGraph, RAG, ChromaDB, Pinecone
+
+## 📊 GitHub Activity
+<p align="center"><img src="https://streak-stats.demolab.com?user=singhanushka90&theme=radical" alt="GitHub streak"></p>
+
+## 📫 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2)](https://www.linkedin.com/in/YOUR-LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,100:ec4899&height=120&section=footer" width="100%">
