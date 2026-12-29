@@ -1,48 +1,178 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=230&section=header&text=Anushka%20Singh&fontSize=55&fontColor=ffffff&desc=Aspiring%20AI%20Engineer%20%7C%20LLM%20%26%20RAG&descSize=20&descAlignY=62" width="100%">
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Anushka%20Singh&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Aspiring%20AI%20Engineer%20%7C%20LLM%20%7C%20RAG%20%7C%20AI%20Agents&descSize=16&descAlignY=65" width="100%" alt="Anushka Singh - Aspiring AI Engineer"/>Building Intelligent Solutions with AI 🚀
 
-## 👩‍💻 About Me
+""GitHub" (https://img.shields.io/badge/GitHub-singhanushka90-181717?style=for-the-badge&logo=github)" (https://github.com/singhanushka90)
+""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)" ([LINKEDIN_URL])
+""Email" (https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:[YOUR_EMAIL])
 
-I'm a 3rd-year B.Tech (AI & Data Science) student at Khwaja Moinuddin Chishti Language University, Lucknow. I build LLM and RAG applications with real backends, and I'm looking for an **AI Engineer internship**.
+</div>---
 
-- 🔭 **Building:** RAG and document-intelligence systems
-- 🧠 **Interests:** LLM apps, retrieval, backend and MLOps
-- 🤝 **Open to:** Internships and collaborations
+👩‍💻 About Me
 
-## 🚀 Featured Projects
+Hi! I'm Anushka Singh, an aspiring AI Engineer pursuing B.Tech in Artificial Intelligence & Data Science at Khwaja Moinuddin Chishti Language University (KMCLU), Lucknow.
 
-### 🔐 KnoVault
-Multi-tenant RAG knowledge base with role-based access control.
+I'm passionate about building intelligent applications using Machine Learning, Deep Learning, Large Language Models, Retrieval-Augmented Generation (RAG), and AI Agents.
 
-`Qdrant` `MongoDB` `RAG` `RBAC` · [View Code](https://github.com/singhanushka90/KnoVault)
+I enjoy turning theoretical concepts into practical projects and exploring how AI can solve real-world problems.
 
-### 🔍 RepoLens AI
-AI project reviewer that uses RAG to analyse projects.
+- 🎓 B.Tech in Artificial Intelligence & Data Science.
+- 🤖 Focused on AI Engineering, LLMs, RAG & AI Agents.
+- 🧠 Interested in Machine Learning and Deep Learning.
+- ⚙️ Building backend systems with FastAPI.
+- ☁️ Exploring AWS and cloud-based AI applications.
+- 💼 Open to AI Engineer Internships and learning opportunities.
 
-`FastAPI` `React` `MongoDB` `JWT` · [View Code](https://github.com/singhanushka90/RepoLens-AI)
+My Goal: To become a skilled AI Engineer by building practical, scalable, and impactful AI applications.
 
-### 🏥 Niramaya AI
-Medical document pipeline with OCR, rule-based classification and user-level data isolation.
+---
 
-`FastAPI` `Qdrant` `JWT` `OCR` · [View Code](https://github.com/singhanushka90/Niramaya-AI)
+🛠️ Tech Stack
 
-### 🤖 Medical Chatbot
-LLM chatbot for medical questions. For educational use only, not medical advice.
+Programming Language
 
-`LangChain` `Groq` `Python` · [View Code](https://github.com/singhanushka90/Medical-Chatbot)
+<p>
+<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python"/>
+</p>AI & Machine Learning
 
-## 🛠️ Tech Stack
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" alt="AI and ML tools"/>
+</p>Machine Learning · Deep Learning · NLP · LLMs · RAG · Embeddings · Vector Search · Hybrid Retrieval · Reranking
 
-<p align="center"><img src="https://skillicons.dev/icons?i=py,fastapi,mongodb,postgres,aws,git,github,vscode" alt="Tech stack"></p>
+LLM & AI Frameworks
 
-**AI/ML:** Machine Learning, Deep Learning, LangChain, LangGraph, RAG, ChromaDB, Pinecone
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI"/>
+</p>LangChain · LangGraph · FastAPI · Pydantic · DeepEval
 
-## 📊 GitHub Activity
+Database & Backend
 
-<p align="center"><img src="https://streak-stats.demolab.com?user=singhanushka90&theme=tokyonight" alt="GitHub streak"></p>
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres&theme=dark" alt="Databases"/>
+</p>Cloud & MLOps
 
-## 📫 Connect
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github&theme=dark" alt="Cloud and development tools"/>
+</p>AWS · MLflow · DVC · Git · GitHub
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0f172a&height=120&section=footer" width="100%">
+🚀 Featured Projects
+
+1. KnoVault
+
+AI-Powered Knowledge Management System
+
+A knowledge management application designed to make document-based information retrieval easier using AI.
+
+Key Technologies:
+
+- Python
+- LangChain
+- RAG
+- FastAPI
+- Vector Search
+- [Add confirmed database and authentication technologies]
+
+🔗 Repository: "KnoVault GitHub Repository" (REPLACE_WITH_KNOVault_REPO_URL)
+
+---
+
+2. RepoLens AI
+
+AI-Powered Repository Analysis
+
+An AI-focused project for exploring and understanding software repositories.
+
+Key Technologies:
+
+- Python
+- [Add actual AI/LLM framework]
+- [Add actual backend technology]
+
+Features: [Add implemented features]
+
+🔗 Repository: "RepoLens AI GitHub Repository" (REPLACE_WITH_REPOLENS_REPO_URL)
+
+---
+
+3. Niramaya AI
+
+Medical Intelligent Document Processing & RAG System
+
+A medical AI project focused on processing medical documents and making their information accessible through intelligent retrieval.
+
+Key Technologies:
+
+- Python
+- FastAPI
+- PostgreSQL
+- SQLAlchemy
+- JWT Authentication
+- OCR
+- LangChain
+- BGE Embeddings
+- RAG
+
+Core Areas:
+
+- Medical document ingestion.
+- Digital and scanned PDF processing.
+- Medical document classification.
+- Text extraction and chunking.
+- Embedding-based retrieval.
+
+🔗 Repository: "Niramaya AI GitHub Repository" (REPLACE_WITH_NIRAMAYA_REPO_URL)
+
+---
+
+4. Medical Chatbot
+
+Medical RAG & Retrieval Evaluation System
+
+An AI-based medical question-answering project focused on retrieving relevant medical information and evaluating retrieval quality.
+
+Key Technologies:
+
+- Python
+- LangChain
+- ChromaDB
+- BGE Embeddings
+- BM25
+- Hybrid Retrieval
+- Reranking
+- Groq
+- DeepEval
+
+Core Areas:
+
+- PDF document ingestion.
+- Dense and sparse retrieval.
+- Hybrid search using Reciprocal Rank Fusion.
+- Contextual precision evaluation.
+- Contextual recall evaluation.
+- LLM-based answer generation.
+
+🔗 Repository: "Medical Chatbot GitHub Repository" (REPLACE_WITH_MEDICAL_CHATBOT_REPO_URL)
+
+---
+
+📊 GitHub Statistics
+
+<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=singhanushka90&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=singhanushka90&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/><img src="https://streak-stats.demolab.com?user=singhanushka90&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak"/></div>---
+
+🤝 Let's Connect
+
+I'm always interested in connecting with developers, AI enthusiasts, and professionals working on innovative AI solutions.
+
+<div align="center">""GitHub" (https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)" (https://github.com/singhanushka90)
+
+""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)" ([LINKEDIN_URL])
+
+""Email" (https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:[YOUR_EMAIL])
+
+</div>---
+
+<div align="center">💡 Learn. Build. Innovate. Repeat.
+
+Building my journey in AI, one project at a time.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=100&section=footer" width="100%" alt="Footer"/></div>
