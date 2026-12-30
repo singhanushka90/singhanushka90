@@ -1,178 +1,199 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Anushka%20Singh&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Aspiring%20AI%20Engineer%20%7C%20LLM%20%7C%20RAG%20%7C%20AI%20Agents&descSize=16&descAlignY=65" width="100%" alt="Anushka Singh - Aspiring AI Engineer"/>Building Intelligent Solutions with AI 🚀
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=venom&color=0:101827,50:164E63,100:2563EB&height=230&section=header&text=ANUSHKA%20SINGH&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=AI%20ENGINEER%20%7C%20LLMs%20%7C%20RAG%20%7C%20AI%20AGENTS&descSize=16&descColor=CBD5E1&descAlignY=60" width="100%" alt="Anushka Singh - AI Engineer"/><h3>Building Intelligent Systems. Learning by Creating. 🚀</h3><p>
+<a href="https://github.com/singhanushka90"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p><img src="https://komarev.com/ghpvc/?username=singhanushka90&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile Views"/></div>---
 
-""GitHub" (https://img.shields.io/badge/GitHub-singhanushka90-181717?style=for-the-badge&logo=github)" (https://github.com/singhanushka90)
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)" ([https://www.google.com/url?sa=i&source=web&rct=j&url=https://in.linkedin.com/in/anushka-singh-5b6874353&ved=2ahUKEwigvK3OzfuYAxX_SmwGHdOUBg4Qy_kOeggIAggBCA0QAA&opi=89978449&cd&psig=AOvVaw11QxB5Nrkz1gHQBn9F7AIg&ust=1798736458202000])
-""Email" (https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:[anushkas28940@gmail.com])
+👩🏻‍💻 About Me
 
-</div>---
+<div align="center">
+<img src="./assets/coding-girl.png" width="90%" alt="Girl coding and developing AI applications"/>
+</div>Hi! I'm Anushka Singh, an undergraduate student pursuing B.Tech in Artificial Intelligence & Data Science at KMCLU, Lucknow.
 
-👩‍💻 About Me
+I'm an aspiring AI Engineer passionate about developing intelligent applications that solve real-world problems.
 
-Hi! I'm Anushka Singh, an aspiring AI Engineer pursuing B.Tech in Artificial Intelligence & Data Science at Khwaja Moinuddin Chishti Language University (KMCLU), Lucknow.
+My journey revolves around understanding how AI systems work internally and transforming that knowledge into practical applications.
 
-I'm passionate about building intelligent applications using Machine Learning, Deep Learning, Large Language Models, Retrieval-Augmented Generation (RAG), and AI Agents.
+Currently, I'm focusing on:
 
-I enjoy turning theoretical concepts into practical projects and exploring how AI can solve real-world problems.
+- 🤖 Building LLM-powered applications.
+- 🔍 Developing advanced Retrieval-Augmented Generation (RAG) systems.
+- 🧠 Exploring AI Agents and agentic workflows.
+- ⚙️ Building scalable backend services using FastAPI.
+- ☁️ Learning AWS and managed AI infrastructure.
+- 📊 Understanding model evaluation and MLOps.
 
-- 🎓 B.Tech in Artificial Intelligence & Data Science.
-- 🤖 Focused on AI Engineering, LLMs, RAG & AI Agents.
-- 🧠 Interested in Machine Learning and Deep Learning.
-- ⚙️ Building backend systems with FastAPI.
-- ☁️ Exploring AWS and cloud-based AI applications.
-- 💼 Open to AI Engineer Internships and learning opportunities.
-
-My Goal: To become a skilled AI Engineer by building practical, scalable, and impactful AI applications.
+Career Goal: Seeking AI Engineer Internship opportunities where I can contribute to real-world projects, strengthen my engineering skills, and grow as an AI Engineer.
 
 ---
 
-🛠️ Tech Stack
+🧠 Technical Skills
 
-Programming Language
+Programming Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python"/>
-</p>AI & Machine Learning
+</p>Artificial Intelligence & Machine Learning
 
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" alt="AI and ML tools"/>
-</p>Machine Learning · Deep Learning · NLP · LLMs · RAG · Embeddings · Vector Search · Hybrid Retrieval · Reranking
+- Machine Learning
+- Deep Learning
+- Natural Language Processing
+- Large Language Models (LLMs)
+- Embeddings and Semantic Search
+- Retrieval-Augmented Generation (RAG)
+- Hybrid Retrieval
+- Reranking
+- Model Evaluation
 
-LLM & AI Frameworks
+LLM Engineering & Frameworks
 
 <p>
 <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI"/>
-</p>LangChain · LangGraph · FastAPI · Pydantic · DeepEval
+</p>- LangChain
+- LangGraph
+- FastAPI
+- Pydantic
+- Groq
+- DeepEval
 
-Database & Backend
+Databases & Storage
 
 <p>
 <img src="https://skillicons.dev/icons?i=mongodb,postgres&theme=dark" alt="Databases"/>
-</p>Cloud & MLOps
+</p>- ChromaDB
+- Qdrant
+- MongoDB
+- PostgreSQL
+
+Cloud & MLOps
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github&theme=dark" alt="Cloud and development tools"/>
-</p>AWS · MLflow · DVC · Git · GitHub
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,vscode&theme=dark" alt="Development tools"/>
+</p>- AWS
+- Amazon S3
+- Amazon Bedrock (learning and implementation planned)
+- MLflow
+- DVC
+- Git & GitHub
 
 ---
 
 🚀 Featured Projects
 
-1. KnoVault
+01. KnoVault — AI-Powered Knowledge Management
 
-AI-Powered Knowledge Management System
+An intelligent document-based knowledge retrieval system.
 
-A knowledge management application designed to make document-based information retrieval easier using AI.
+KnoVault focuses on making organizational information accessible through natural-language questions instead of manually searching through multiple documents.
 
-Key Technologies:
+Core capabilities:
 
-- Python
-- LangChain
-- RAG
-- FastAPI
-- Vector Search
-- [Add confirmed database and authentication technologies]
+- Document-based question answering.
+- Retrieval-Augmented Generation.
+- Hybrid retrieval for relevant information.
+- Answers grounded in uploaded documents.
+- HR and employee-oriented knowledge retrieval workflows.
 
-🔗 Repository: "KnoVault GitHub Repository" (REPLACE_WITH_KNOVault_REPO_URL)
+Tech Stack: Python · LangChain · RAG · Vector Search · Backend APIs · Database
 
----
-
-2. RepoLens AI
-
-AI-Powered Repository Analysis
-
-An AI-focused project for exploring and understanding software repositories.
-
-Key Technologies:
-
-- Python
-- [Add actual AI/LLM framework]
-- [Add actual backend technology]
-
-Features: [Add implemented features]
-
-🔗 Repository: "RepoLens AI GitHub Repository" (REPLACE_WITH_REPOLENS_REPO_URL)
+🔗 Repository: "Explore KnoVault" (https://github.com/singhanushka90)
 
 ---
 
-3. Niramaya AI
+02. RepoLens AI — AI Repository Project
 
-Medical Intelligent Document Processing & RAG System
+An AI-focused project in my portfolio.
 
-A medical AI project focused on processing medical documents and making their information accessible through intelligent retrieval.
+Tech Stack: To be updated with the implemented technologies.
 
-Key Technologies:
+Features: Project details and implemented capabilities will be documented here.
 
-- Python
-- FastAPI
-- PostgreSQL
-- SQLAlchemy
-- JWT Authentication
-- OCR
-- LangChain
-- BGE Embeddings
-- RAG
+🔗 Repository: "Explore RepoLens AI" (YOUR_REPOLENS_REPO_URL)
 
-Core Areas:
+---
 
-- Medical document ingestion.
+03. NIRAMAYA AI — Medical IDP & RAG
+
+Intelligent Medical Document Processing and Retrieval System
+
+NIRAMAYA AI aims to simplify medical document processing and information retrieval by combining document intelligence with Retrieval-Augmented Generation.
+
+Current implementation areas:
+
+- Secure user authentication using JWT.
+- Patient and document management.
 - Digital and scanned PDF processing.
-- Medical document classification.
-- Text extraction and chunking.
-- Embedding-based retrieval.
+- OCR-based text extraction.
+- Rule-based medical document classification.
+- Document chunking and embedding generation.
+- Patient-aware document retrieval.
+- Source-aware RAG responses.
 
-🔗 Repository: "Niramaya AI GitHub Repository" (REPLACE_WITH_NIRAMAYA_REPO_URL)
+Planned AWS integration:
 
----
+- Amazon S3 for document storage.
+- Amazon Bedrock for managed foundation models and embeddings.
+- AWS-managed RAG architecture exploration.
 
-4. Medical Chatbot
+Tech Stack: Python · FastAPI · PostgreSQL · SQLAlchemy · JWT · OCR · LangChain · Qdrant · AWS (planned integration)
 
-Medical RAG & Retrieval Evaluation System
-
-An AI-based medical question-answering project focused on retrieving relevant medical information and evaluating retrieval quality.
-
-Key Technologies:
-
-- Python
-- LangChain
-- ChromaDB
-- BGE Embeddings
-- BM25
-- Hybrid Retrieval
-- Reranking
-- Groq
-- DeepEval
-
-Core Areas:
-
-- PDF document ingestion.
-- Dense and sparse retrieval.
-- Hybrid search using Reciprocal Rank Fusion.
-- Contextual precision evaluation.
-- Contextual recall evaluation.
-- LLM-based answer generation.
-
-🔗 Repository: "Medical Chatbot GitHub Repository" (REPLACE_WITH_MEDICAL_CHATBOT_REPO_URL)
+🔗 Repository: "Explore NIRAMAYA AI" (YOUR_NIRAMAYA_REPO_URL)
 
 ---
 
-📊 GitHub Statistics
+04. Medical RAG Evaluation — Medical Question Answering
 
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=singhanushka90&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=singhanushka90&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/><img src="https://streak-stats.demolab.com?user=singhanushka90&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak"/></div>---
+A Retrieval-Augmented Generation system focused on medical document retrieval and evaluation.
+
+This project explores how retrieval quality can be improved and evaluated when answering questions from medical documents.
+
+Core capabilities:
+
+- Medical PDF ingestion and processing.
+- Dense retrieval using BGE embeddings.
+- Sparse retrieval using BM25.
+- Hybrid retrieval using Reciprocal Rank Fusion.
+- Cross-encoder reranking.
+- LLM-powered answer generation.
+- Retrieval evaluation using DeepEval.
+- Contextual Precision and Contextual Recall metrics.
+- Evaluation dashboard.
+
+Tech Stack: Python · LangChain · ChromaDB · BGE · BM25 · Groq · DeepEval · Streamlit · AWS S3
+
+🔗 Repository: "Explore Medical RAG Evaluation" (YOUR_MEDICAL_RAG_REPO_URL)
+
+---
+
+📈 GitHub Analytics
+
+<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=singhanushka90&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="95%" alt="GitHub Statistics"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=singhanushka90&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="95%" alt="Most Used Programming Languages"/><img src="https://streak-stats.demolab.com?user=singhanushka90&theme=tokyonight&hide_border=true" width="95%" alt="GitHub Contribution Streak"/></div>---
+
+🎯 Currently Exploring
+
+- Advanced RAG architectures.
+- Agentic AI using LangGraph.
+- Amazon Bedrock and AWS AI services.
+- Production-ready LLM applications.
+- AI evaluation and observability.
+- Scalable backend architecture.
+
+---
 
 🤝 Let's Connect
 
-I'm always interested in connecting with developers, AI enthusiasts, and professionals working on innovative AI solutions.
+I'm open to connecting with AI engineers, developers, recruiters, and people working on interesting AI projects.
 
-<div align="center">""GitHub" (https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)" (https://github.com/singhanushka90)
+<div align="center"><a href="https://github.com/singhanushka90">
+<img src="https://img.shields.io/badge/GitHub-singhanushka90-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+</a><a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a><a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email"/>
+</a><br/><br/>
 
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)" ([LINKEDIN_URL])
+💙 Learn. Build. Experiment. Innovate.
 
-""Email" (https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:[YOUR_EMAIL])
+Not just learning AI — building with AI.
 
-</div>---
-
-<div align="center">💡 Learn. Build. Innovate. Repeat.
-
-Building my journey in AI, one project at a time.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=100&section=footer" width="100%" alt="Footer"/></div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,100:164E63&height=120&section=footer" width="100%" alt="Profile footer"/></div>
