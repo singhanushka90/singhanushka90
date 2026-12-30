@@ -1,8 +1,8 @@
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Anushka%20Singh&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Aspiring%20AI%20Engineer%20%7C%20LLM%20%7C%20RAG%20%7C%20AI%20Agents&descSize=16&descAlignY=65" width="100%" alt="Anushka Singh - Aspiring AI Engineer"/>Building Intelligent Solutions with AI 🚀
 
 ""GitHub" (https://img.shields.io/badge/GitHub-singhanushka90-181717?style=for-the-badge&logo=github)" (https://github.com/singhanushka90)
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)" ([])
-""Email" (https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:[YOUR_EMAIL])
+""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)" ([https://www.google.com/url?sa=i&source=web&rct=j&url=https://in.linkedin.com/in/anushka-singh-5b6874353&ved=2ahUKEwigvK3OzfuYAxX_SmwGHdOUBg4Qy_kOeggIAggBCA0QAA&opi=89978449&cd&psig=AOvVaw11QxB5Nrkz1gHQBn9F7AIg&ust=1798736458202000])
+""Email" (https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:[anushkas28940@gmail.com])
 
 </div>---
 
